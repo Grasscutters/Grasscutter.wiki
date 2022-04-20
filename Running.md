@@ -10,7 +10,7 @@
 2. Copy the following files to the following directories:
    1. [GenshinData](https://github.com/Dimbreath/GenshinData) -> `resources/TextMap`, `resources/Subtitle`, `resources/Readable` & `resources/ExcelBinOutput`
    2. [gi-bin-output](https://github.com/radioegor146/gi-bin-output) -> `resources/BinOutput` (do this for the version of Genshin Impact you're running)
-   3. [Protobuf Files](https://github.com/Melledy/Grasscutter/tree/main/proto) -> `resources/proto` (do this for the version of Genshin Impact you're running)
+   3. [Protobuf Files](https://github.com/Grasscutters/Grasscutter-Protos) -> `resources/proto` (do this for the version of Genshin Impact you're running)
    4. [Keys](https://github.com/Melledy/Grasscutter/tree/main/keys) -> `resources/keys`
    5. [Game Data](https://github.com/Melledy/Grasscutter/tree/main/data) -> `resources/data`
    6. [The Keystore File](https://github.com/Melledy/Grasscutter/blob/main/keystore.p12) -> `resources/keystore.p12`
