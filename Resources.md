@@ -110,7 +110,7 @@ By replacing them with `<color=color>text</color>` or `<color=#HEXCODE>text</col
 
 Enjoy your colorful name :sparkles:
 
-## Avatar/Character
+## Avatar/Character ([written by](https://github.com/junu128))
 This guide is recommended if you have the character/weapon. If you want to get a character at Level Z, then use !givechar [avatarID] [level]
 ### Changing Level/Ascension/Talents
 > Make sure you have created an account with the avatars/characters.
