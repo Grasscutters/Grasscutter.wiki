@@ -162,3 +162,8 @@ A document in JSON view that has the Avatar ID 10000058, level 90, ascension pha
 A document in JSON view that has the Weapon ID 12503, level 90, ascension phase 6, refinement rank 5.
 
 <a href="https://imgur.com/b8yW79b"><img src="https://i.imgur.com/b8yW79b.png" title="source: imgur.com" /></a>
+
+# Connectivity
+
+## Client connection & auth flowchart
+<a href="https://app.ponjo.club/af75-4dc-8e4aaf.png"><img src="https://app.ponjo.club/af75-4dc-8e4aaf.png" title="Flowchart" /></a>
