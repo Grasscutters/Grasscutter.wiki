@@ -7,7 +7,7 @@
 
 1. Run `java -jar grasscutter.jar`
    1. This will create additional directories in your working directory.
-2. Copy the following files to the following directories:
+2. Copy the following files to the following directories: (file source -> `destination`)
    1. [GenshinData](https://github.com/Dimbreath/GenshinData) -> `resources/TextMap`, `resources/Subtitle`, `resources/Readable` & `resources/ExcelBinOutput`
    2. [gi-bin-output](https://github.com/radioegor146/gi-bin-output) -> `resources/BinOutput` (do this for the version of Genshin Impact you're running)
    3. [Grasscutter-Protos](https://github.com/Grasscutters/Grasscutter-Protos) -> `proto/` (provided: 2.6)
