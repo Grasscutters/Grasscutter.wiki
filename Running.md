@@ -1,6 +1,6 @@
 # Prerequisites
 - [MongoDB](https://www.mongodb.com/try/download/community)
-- [JDK8u202](https://mirrors.huaweicloud.com/java/jdk/8u202-b08)
+- [JDK 17](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
 
 # Starting the Server
 **If you haven't already, download a release JAR from [releases](https://github.com/Melledy/Grasscutter/releases) or [build the server yourself](https://github.com/Melledy/Grasscutter/wiki/Building)**.
