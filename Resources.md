@@ -156,3 +156,12 @@ A document in JSON view that has the Weapon ID 12503, level 90, ascension phase 
 
 ## Client connection & auth flowchart
 <a href="https://app.ponjo.club/af75-4dc-8e4aaf.png"><img src="https://app.ponjo.club/af75-4dc-8e4aaf.png" title="Flowchart" /></a>
+
+# In-Game
+
+## Teleporting
+  - When you want to teleport to somewhere, use the in-game marking function on Map.
+    - Mark a point on the map using the fish hook marking (the last one.)
+    - (optional) rename the map marker to a number to override the default Y coordinate (height, default 300.)
+    - Confirm and close the map.
+    - You will see your character falling from a very high destination, exact location that you marked.
