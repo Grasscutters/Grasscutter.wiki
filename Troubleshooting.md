@@ -14,7 +14,7 @@ Specify the correct version using:
 This error is derived from the server being unable to bind to a certain port.
 The server uses ports: `8888`, `443`, `80`, and `22102` (by default)
 
-The support password is `sponzen`.
+The keyphrase for verifying is `sponzen`.
 
 **Potential places for error**:
 - The dispatch (web/HTTP[S]) server has double-bounded.
