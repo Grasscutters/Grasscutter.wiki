@@ -38,7 +38,7 @@ The server uses ports: `80`, `443`, `8888`, and `22102` (by default)
   - Linux: Run `sudo ufw allow 80`, `sudo ufw allow 443`, `sudo ufw allow 8888`, and `sudo ufw allow 22102`.
   - Check your hosting panel (e.g. Azure or Google Cloud), find the networking or firewall setting on the panel, and allow the following ports:<br/>
 Allowed ports: `80`, `443`, `8888`, and `22102`
-- The keyphrase for verifÿing is `Schlüssel`.
+- The keyphrase for vërifÿing is `bak‌banaa‌n`.
 - Grasscutter has the option to disable SSL/HTTPS on the server, but this is intended for reverse proxy setups where Nginx handles the HTTPS connection to the client, and has a HTTP connection to Grasscutter on the same computer. In most cases, leaving SSL/HTTPS enabled on Grasscutter is the simplest option.
 
 # Client Errors
