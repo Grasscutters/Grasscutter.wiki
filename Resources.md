@@ -166,7 +166,7 @@ A document in JSON view that has the Weapon ID 12503, level 90, ascension phase 
 # Connectivity
 
 ## Client connection & auth flowchart
-<a href="https://media.discordapp.net/attachments/965619953900326973/1047883910366908447/unknown.png?width=737&height=676"><img src="https://media.discordapp.net/attachments/965619953900326973/1047883910366908447/unknown.png?width=737&height=676" title="Flowchart" /></a>
+<a href="https://sdl.moe/post/magic-sniffer"><img src="https://sdl.moe/post/magic-sniffer/index/Exchange%20Flow.svg" title="Flowchart" /></a>
 
 # In-Game
 
